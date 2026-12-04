@@ -66,7 +66,7 @@ Here are some of the analytics projects I am building to demonstrate my approach
 - **Tools & Techniques:** SQL Server, SQL Queries, Data Exploration.
 - **Dataset:** 300,000+ rows.
 - **Overview:** SQL-based analysis of flight ticket pricing data, exploring pricing patterns and variations across the dataset.
-- **Project:** [View Project Repository](INSERT_LINK_HERE)
+- **Project:** [View Project Repository](https://github.com/Ruttysmith/Flight-Ticket-Pricing-Analysis)
 
 
 ### 4. HR Workforce Analytics & Employee Performance
