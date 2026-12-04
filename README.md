@@ -58,7 +58,7 @@ Here are some of the analytics projects I am building to demonstrate my approach
 - **Focus:** Customer churn, retention patterns, and customer behaviour.
 - **Tools & Techniques:** Power BI, Power Query, DAX, Data Modelling, KPI Development.
 - **Overview:** Analysis of telecommunications customer data to examine churn patterns, identify customer segments, and evaluate retention-related metrics.
-- **Project:** [View Project Repository](INSERT_LINK_HERE)
+- **Project:** [View Project Repository](https://github.com/Ruttysmith/Telecommunication-Customer-Churn-Analysis)
 
 ### 3. Flight Ticket Price Analysis Using SQL
 
